@@ -1,0 +1,11 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mark" x1="18" y1="12" x2="112" y2="118" gradientUnits="userSpaceOnUse"><stop stop-color="#ffb11b"/><stop offset=".5" stop-color="#ff5a1f"/><stop offset="1" stop-color="#b52b08"/></linearGradient>
+    <linearGradient id="check" x1="43" y1="38" x2="91" y2="91" gradientUnits="userSpaceOnUse"><stop stop-color="#fff9f4"/><stop offset="1" stop-color="#ffe0cc"/></linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="31" fill="url(#mark)"/>
+  <rect x="15" y="15" width="98" height="98" rx="28" stroke="white" stroke-opacity=".24" stroke-width="3"/>
+  <circle cx="64" cy="64" r="30" stroke="white" stroke-opacity=".28" stroke-width="3"/>
+  <path d="M43 61.5L57.5 76L86 45" stroke="url(#check)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="93" cy="39" r="7" fill="#ffe0cc"/><circle cx="93" cy="39" r="13" stroke="#ffe0cc" stroke-opacity=".28" stroke-width="4"/>
+</svg>

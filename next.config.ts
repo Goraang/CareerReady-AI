@@ -4,6 +4,7 @@ const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
+  serverExternalPackages: ["pdf-parse", "pdfjs-dist", "better-sqlite3"],
   turbopack: {
     rules: {
       "*.css": {
